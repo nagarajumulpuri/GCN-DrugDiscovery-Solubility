@@ -181,10 +181,10 @@ Metrics: <br>
 ## Part 3 — Bond-Aware GNNs
 ### Objective
 Implement bond-aware graph neural networks and compare four architectures:
-  - GCN
-  - GIN
+  - GCN (Graph Convolutional Network)
+  - GIN (Graph Isomorphism Network) 
   - GraphSAGE
-  - GAT
+  - GAT (Graph Attention Network) <br>
 All models use atom embeddings and bond embeddings.
 
 ### 3.1 Bond-aware molecular representation
